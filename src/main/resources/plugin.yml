@@ -1,0 +1,20 @@
+name: Superintendent
+version: '${project.version}'
+main: com.iruixos.superintendent.SuperintendentPlugin
+api-version: '26.4.1'
+author: iruixos
+description: 'Coordinates travel preparation, personal ambient effects and on-demand memory diagnostics. https://iruixos.com'
+commands:
+  superintendent:
+    description: Inspect tick health, sample plugin memory or choose your ambient effects preference.
+    usage: /superintendent memory [start [seconds]|stop|history|show <plugin>|page] | /superintendent status | /superintendent effects [normal|reduced]
+permissions:
+  superintendent.memory:
+    description: Sample plugin allocations and inspect server memory reports.
+    default: op
+  superintendent.status:
+    description: Inspect recent tick durations and travel preparation activity.
+    default: op
+  superintendent.effects:
+    description: Choose your own ambient effects preference.
+    default: true

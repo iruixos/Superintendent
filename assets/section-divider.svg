@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="72" viewBox="0 0 1600 72">
+  <title>Superintendent signal box and railway</title>
+  <defs>
+    <linearGradient id="track">
+      <stop stop-color="#107668" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#1da88b"/>
+      <stop offset=".5" stop-color="#7ed76e"/>
+      <stop offset=".6" stop-color="#1da88b"/>
+      <stop offset="1" stop-color="#107668" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path stroke="url(#track)" stroke-width="3" d="M0 32h1600M0 40h1600"/>
+  <path stroke="url(#track)" stroke-width="14" stroke-dasharray="3 19" opacity=".65" d="M0 36h1600"/>
+  <path fill="#0a423b" stroke="#289d79" stroke-width="2" d="M778 8h44l8 8v40l-8 8h-44l-8-8V16z"/>
+  <path fill="#065349" d="M776 16h48v39h-48z"/>
+  <path fill="#06231f" d="M781 18h38v35h-38z"/>
+  <path fill="#9ffc72" d="M787 26h6v6h-6zm20 0h6v6h-6zm-17 12h5v4h10v-4h5v5h-5v3h-10v-3h-5z"/>
+  <path fill="#f5a74d" d="M748 30h12v12h-12zm92 0h12v12h-12z"/>
+  <path fill="#fff1a8" d="M751 33h6v6h-6zm92 0h6v6h-6z"/>
+</svg>

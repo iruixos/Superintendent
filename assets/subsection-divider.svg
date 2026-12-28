@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="42" viewBox="0 0 1600 42">
+  <title>Green railway signal</title>
+  <defs>
+    <linearGradient id="rail">
+      <stop stop-color="#169669" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#169669"/>
+      <stop offset=".56" stop-color="#169669"/>
+      <stop offset="1" stop-color="#169669" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M100 21h1400" stroke="url(#rail)" stroke-width="2"/>
+  <rect x="771" y="9" width="58" height="24" rx="5" fill="#084636" stroke="#22ab86" stroke-width="2"/>
+  <path fill="#e59641" d="M780 16h10v10h-10z"/>
+  <path fill="#42af86" d="M795 16h10v10h-10z"/>
+  <path fill="#a5fb61" d="M810 16h10v10h-10z"/>
+</svg>

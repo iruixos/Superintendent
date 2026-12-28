@@ -1,0 +1,11 @@
+# Changes take effect on the next server start.
+travel-preparation:
+  enabled: true
+  # With WayBridge, prepare Paper's block data once at startup to reduce first-warp delay.
+  # This trades a little startup time for a smoother first arrival. No chunks are read.
+  warm-block-data: true
+  # Concurrent speculative trips across participating plugins. Valid range 1 to 8.
+  max-concurrent: 2
+ambient-audience:
+  # Allows participating plugins to target ambient effects using player preferences.
+  enabled: true
